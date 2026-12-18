@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=500&color=00E6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Shuaib+Ahamad;Aspiring+Cybersecurity+Professional;Full-Stack+Web+Developer;Hardware+%26+3D+Printing+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=500&color=00E6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Shuaib+Ahamad;Aspiring+Cybersecurity+Professional;Full-Stack+Web+Developer;Hardware+%26+3D+Printing+Enthusiast" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <a href="https://macpanthor.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-%2300E6FF.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  <a href="https://macpanthor.com/">
+    <img src="https://img.shields.io/badge/Portfolio-%2300E6FF.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Shuaib Ahamad | Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/shuaibahamad">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -12,7 +12,7 @@
   <a href="mailto:shuaibahmadh200503@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="mailto:shuiab@macpanthor.com">
+  <a href="mailto:shuaib@macpanthor.com">
     <img src="https://img.shields.io/badge/Work_Email-00E6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Work Email" />
   </a>
   <a href="https://github.com/macpanthor">
@@ -29,7 +29,7 @@ I'm a student at **Albukhary International University (AIU), Malaysia**, passion
 - 🎓 **University:** Albukhary International University (AIU) — BSc Computer Science (Honours), Oct 2026 – Present
 - 📍 **Location:** Malaysia
 - 🎯 **Focus:** Cybersecurity & Full-Stack Web Development
-- 📅 **GitHub Age:** Joined Dec 7, 2021 — ~4.5 years young! 🎂
+- 📅 **GitHub Age:** Joined Dec 7, 2021 — ~5 years young! 🎂
 - 🌱 **Learning:** Embedded Systems & Computer Vision
 - ⚡ **Fun Fact:** I built a custom RGB LED desk with 330 WS2812B LEDs controlled by ESP32!
 
@@ -47,7 +47,7 @@ Coursework and self-driven work spanning full-stack web development, databases, 
 
 ## 🛠️ Skills & Technologies
 
-### 💻 Languages
+### 💻 Languages & Databases
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -72,7 +72,7 @@ Coursework and self-driven work spanning full-stack web development, databases, 
 
 ![3D Printing](https://img.shields.io/badge/3D_Printing-00D084?style=flat&logo=autodesk&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![WLED](https://img.shields.io/badge/WLED-00BFFF?style=flat&logo=led-strip&logoColor=white)
+![WLED](https://img.shields.io/badge/WLED-00BFFF?style=flat)
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-FF6B00?style=flat&logo=autodesk&logoColor=white)
 
 ---
@@ -80,16 +80,16 @@ Coursework and self-driven work spanning full-stack web development, databases, 
 ## 📂 Projects
 
 ### 🏨 Warden Inspection System
-A web-based hostel management platform that manages student rooms, inspection zones, wardens, maintenance requests and complaints across **13 blocks and 780+ rooms**.
+A web-based hostel management platform built for **Albukhary International University (AIU)**, managing room inspections, maintenance requests, complaints and duty rosters across **13 blocks, ~945 rooms and ~2,805 bed zones** with role-based access control.
 
-`HTML` `CSS` `JavaScript` `PHP` `MySQL` `XAMPP`
+`HTML` `CSS` `JavaScript` `PHP` `MySQL` `XAMPP` `RBAC`
 
-[![Repo](https://img.shields.io/badge/View_on_GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/macpanthor/wardensystemaiu)
+🔒 *Private repository — [view the case study](https://macpanthor.com/projects.html).*
 
 ---
 
 ### 💡 WLED LED Desk Build
-Custom RGB LED desk lighting system using **330x WS2812B LEDs** controlled by an ESP32 microcontroller running WLED firmware with 4 power injection points.
+Custom RGB LED desk lighting system using **330× WS2812B LEDs** controlled by an ESP32 microcontroller running WLED firmware with 4 power injection points.
 
 `ESP32` `WLED` `WS2812B` `Power Electronics`
 
@@ -141,7 +141,7 @@ A self-hosted URL shortener and QR code generator for the `go.macpanthor.com` su
 
 ---
 
-## � Random Dev Quote
+## 💬 Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
@@ -161,7 +161,7 @@ A self-hosted URL shortener and QR code generator for the `go.macpanthor.com` su
 
 ---
 
-## � GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=macpanthor&theme=dark&hide_border=true&background=0D1117&stroke=00E6FF&ring=00E6FF&fire=00E6FF&currStreakLabel=00E6FF" />
@@ -169,11 +169,11 @@ A self-hosted URL shortener and QR code generator for the `go.macpanthor.com` su
 
 ---
 
-## �📫 Get In Touch
+## 📫 Get In Touch
 
-- 🌐 **Portfolio:** [macpanthor.github.io](https://macpanthor.github.io/)
+- 🌐 **Portfolio:** [Shuaib Ahamad | Portfolio](https://macpanthor.com/)
 - 💼 **LinkedIn:** [shuaibahamad](https://www.linkedin.com/in/shuaibahamad)
-- 📧 **Email:** [shuaibahmadh200503@gmail.com](mailto:shuaibahmadh200503@gmail.com) · [shuiab@macpanthor.com](mailto:shuiab@macpanthor.com)
+- 📧 **Email:** [shuaibahmadh200503@gmail.com](mailto:shuaibahmadh200503@gmail.com) · [shuaib@macpanthor.com](mailto:shuaib@macpanthor.com)
 - 🐙 **GitHub:** [@macpanthor](https://github.com/macpanthor)
 
 ---
